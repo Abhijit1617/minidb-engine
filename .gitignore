@@ -1,0 +1,8 @@
+target/
+data/
+cp.txt
+.idea/
+*.iml
+.classpath
+.project
+.settings/
