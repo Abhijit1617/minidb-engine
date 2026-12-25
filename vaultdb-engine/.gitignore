@@ -1,0 +1,8 @@
+target/
+vault-data/
+*.log
+*.db
+.idea/
+*.iml
+.vscode/
+.DS_Store
